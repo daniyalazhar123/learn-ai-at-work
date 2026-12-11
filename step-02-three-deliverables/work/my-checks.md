@@ -14,3 +14,10 @@ I checked these 5 payments myself:
 - The sheet uses formulas, not typed numbers.
 - The memo and slides show the same total owed (36,878.25) and overdue (17,765.64).
 - Every policy claim in the memo is correct (I checked sections 4, 5, 6, 8).
+# Rosa's Decisions
+
+Rosa has reviewed the eight payments that needed a person and decided:
+- PAY-9035 (Bluebell): part payment of 50.49 to INV-4247. Approved.
+- PAY-9036 (Station Square): 281.05 to INV-4242, with 120.00 held as unallocated. Approved.
+- PAY-9038 (Westgate): split as 1,442.92 to INV-4256 and 1,395.69 to INV-4197. Approved.
+- The other five payments (PAY-9037, 9039, 9040, 9041, 9042) remain unallocated.

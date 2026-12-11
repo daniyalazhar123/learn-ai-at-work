@@ -1,0 +1,5 @@
+payment_id,invoice_no,amount,confirmed_by,date,note
+PAY-9035,INV-4247,50.49,Rosa,2026-11-02,Part payment applied to INV-4247; 50.50 stays open. Confirmation relayed in chat; Rosa's own record not seen by the worker.
+PAY-9036,INV-4242,281.05,Rosa,2026-11-02,Clears INV-4242; the 120.00 excess stays unallocated for contact and refund decision (policy 8.2 and 8.3). Confirmation relayed in chat.
+PAY-9038,INV-4256,1442.92,Rosa,2026-11-02,One payment pays two invoices in full. Confirmation relayed in chat.
+PAY-9038,INV-4197,1395.69,Rosa,2026-11-02,One payment pays two invoices in full. Confirmation relayed in chat.
